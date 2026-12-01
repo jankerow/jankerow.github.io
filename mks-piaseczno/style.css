@@ -1,0 +1,71 @@
+
+
+nav a {
+  margin: 35px 5px 5px 5px;
+  display: inline-block;       /* Pozwala ustawić padding i marginesy jak dla bloku */
+  padding: 12px 24px;          /* Odstęp wewnątrz przycisku (góra/dół, boki) */
+  background-color: #1e3aa0;   /* Kolor tła przycisku */
+  color: #ffffff;              /* Kolor tekstu */
+  text-decoration: none;       /* Usunięcie domyślnego podkreślenia linku */
+  font-weight: bold;           /* Pogrubienie tekstu */
+  border-radius: 6px;          /* Zaokrąglenie rogów */
+  transition: background-color 0.2s ease; /* Płynna zmiana koloru po najechaniu */
+  vertical-align: top;
+}
+
+/* Efekt po najechaniu kursorem */
+nav a:hover {
+  background-color: #0056b3;
+}
+
+nav {
+    text-align: right;
+}
+    
+nav img {
+  height: 100px;
+  margin: 5px 20px;
+}
+
+body {
+    margin: 0;
+    font-family: sans-serif;     /* Czcionka bezszeryfowa */
+}
+
+main {
+    background-color: #1e3aa0;
+    min-height: 100%;
+    color: white;
+    padding: 10px;
+}
+
+main h1 {
+    font-size: 50px;
+    text-align: center;
+}
+main h2 {
+    font-size: 30px;
+    text-align: center;
+}
+main p {
+    font-size: 20px;
+}
+
+main p a {
+    color: white;
+}
+
+.photo img {
+    max-height: 400px;
+    max-width: 400px;
+    margin: 30px;
+}
+
+.gallery {
+    margin-inline: auto;
+}
+
+.icon {
+    max-height: 40px;
+    margin: -10px 10px;
+}
